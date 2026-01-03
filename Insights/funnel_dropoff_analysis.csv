@@ -1,0 +1,5 @@
+stage,users,drop_off_percentage
+product_page,5000,50.0
+cart,1500,70.0
+checkout,450,70.0
+purchase,225,50.0
